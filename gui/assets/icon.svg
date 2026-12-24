@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF4F69"/>
+      <stop offset="100%" stop-color="#FA243C"/>
+    </linearGradient>
+  </defs>
+  <!-- Apple-style rounded squircle -->
+  <rect x="8" y="8" width="240" height="240" rx="56" ry="56" fill="url(#bg)"/>
+  <!-- Minimalist eighth-note pair -->
+  <g fill="#FFFFFF">
+    <!-- Note heads -->
+    <circle cx="88" cy="176" r="24"/>
+    <circle cx="164" cy="160" r="24"/>
+    <!-- Stems -->
+    <rect x="98" y="78" width="14" height="98" rx="4"/>
+    <rect x="174" y="62" width="14" height="98" rx="4"/>
+    <!-- Top beam -->
+    <path d="M98 78 L188 60 L188 84 L98 102 Z"/>
+  </g>
+</svg>

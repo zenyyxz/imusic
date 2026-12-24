@@ -1,0 +1,7 @@
+build/
+gui/build/
+*.o
+*.a
+*.user
+.cache/
+compile_commands.json
